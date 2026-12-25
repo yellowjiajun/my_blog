@@ -1,4 +1,4 @@
-/* Yellow 的博客 · 全站共享样式 */
+/* Yellow \u7684\u535a\u5ba2 \u00b7 \u5168\u7ad9\u5171\u4eab\u6837\u5f0f */
 :root {
   color-scheme: light;
   --paper: #f5f3ec;
@@ -170,6 +170,11 @@ article sup a { font-size: .72em; text-decoration: none; }
   .archive-list li { grid-template-columns: 80px minmax(0, 1fr); gap: 8px; }
   .archive-title { font-size: 18px; }
 }
+#post-list { --ink: #22271f; --muted: #5f665b; --accent: #2c6459; --line: #d9ddd0; --surface: #fffef9; }
+html[data-theme="dark"] #post-list { --ink: #e9ecdf; --muted: #abb6ad; --accent: #94dcc1; --line: #353f49; --surface: #202730; }
+.search-bar input { accent-color: var(--accent); }
+.search-bar button { height: 42px; padding: 8px 18px; border: 1px solid var(--accent); border-radius: 8px; color: var(--surface); background: var(--accent); font: inherit; font-size: 14px; cursor: pointer; }
+html[data-theme="dark"] .search-bar button { color: #171b22; }
 @media (max-width: 390px) {
   .wrap { width: calc(100% - 28px); }
   .main-nav { gap: 11px; }
