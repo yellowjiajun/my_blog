@@ -1,0 +1,65 @@
+<!doctype html>
+<!--
+  复制本文件并命名为此站点中尚不存在的 post-编号.html，
+  修改本页文章标题、描述、分类、日期、正文和目录。
+  在 scripts/new-post.mjs 中登记后，再运行 node scripts/build.mjs。
+-->
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>文章标题 — Yellow 的博客</title>
+  <meta name="description" content="文章摘要">
+  <meta name="theme-color" content="#f4f2eb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#171b22" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+</head>
+<body id="top" data-page="post">
+  <a class="skip-link" href="#article">跳到正文</a>
+  <header class="masthead wrap">
+    <a class="brand" href="index.html">Yellow<span class="brand-dot">.</span><small>我的博客</small></a>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="index.html">首页</a><a href="archive.html">文章</a><a href="index.html#about">关于</a>
+      <button class="theme-toggle" type="button" aria-label="切换颜色模式">◐</button>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <header class="article-header">
+      <a class="back-link" href="archive.html">← 全部文章</a>
+      <p class="eyebrow">分类 · 序号</p>
+      <h1>文章标题</h1>
+      <p class="description">文章摘要</p>
+      <p class="article-meta"><time datetime="2026-12-24">2026 年 12 月 24 日</time><span>约 1 分钟阅读</span></p>
+    </header>
+
+    <div class="article-layout">
+      <aside class="toc" aria-label="文章目录">
+        <p>目录</p>
+        <nav><a href="#section-1">第一节</a><a href="#section-2">第二节</a></nav>
+      </aside>
+      <div>
+      <article id="article" tabindex="-1">
+        <p class="lead">这里写一段引言。把想说的核心想法放在最前面。</p>
+        <h2 id="section-1">第一节</h2>
+        <p>这里写正文。用 <code>&lt;p&gt;</code> 组织段落，用 <code>&lt;strong&gt;</code> 强调，也可以放<strong>加粗文字</strong>或 <code>&lt;a href="..."&gt;文字&lt;/a&gt;</code> 链接。</p>
+        <blockquote>放一句值得停下来读的话。</blockquote>
+        <h2 id="section-2">第二节</h2>
+        <ul><li>列表项一</li><li>列表项二</li><li>列表项三</li></ul>
+        <pre><code>function hello() {
+  return "hello";
+}</code></pre>
+        <hr>
+        <p class="article-end">留一点空白，写完一个想法。</p>
+      </article>
+      <nav class="article-footer-nav" data-post-nav aria-label="相邻文章"><a href="archive.html">全部文章 →</a></nav>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer wrap"><p>© <span data-year>2026</span> Yellow · 写点有用的。</p><a href="#top">回到顶部 ↑</a></footer>
+  <script src="posts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+<!-- 新建文章时先保存为 post-001.html（若尚未存在），再重新导出模板。 -->
